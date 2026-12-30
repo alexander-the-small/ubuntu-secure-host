@@ -43,7 +43,7 @@ All domains run as separate Linux users with strict directory permissions and is
 
 ```bash
 # Download
-curl -fsSL -o 01.install.system.sh https://raw.githubusercontent.com/<your-username>/ubuntu-host-manager/main/01.install.system.sh
+curl -fsSL -o 01.install.system.sh https://raw.githubusercontent.com/alexander-the-small/ubuntu-host-manager/main/01.install.system.sh
 chmod +x 01.install.system.sh
 
 # Run
