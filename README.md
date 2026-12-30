@@ -162,6 +162,13 @@ These are powerful system administration tools. Always:
 
 Use at your own risk.
 
+
+## What I would fix first
+
+- Make the npm install step safer (ignore-scripts or install as a different user then harden).
+- Document clearly that the SFTP user and the Node process share the same UID — any code the SFTP user can get executed is effectively running as that user.
+- Optionally tighten the authorized_keys file mode to 0600/0640.
+
 ---
 
 ## Contributing
